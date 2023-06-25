@@ -9,3 +9,6 @@
 - Information Architecture(Notion 링크)
 - Screen Discription(Notion 링크)
 - Menu Structure(Notion
+
+### 기술 포스트 및 트러블 슈팅
+- 열정이 담아 정리한 경험(링크)

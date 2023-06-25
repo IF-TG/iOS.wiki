@@ -8,5 +8,3 @@
 - Information Architecture(Notion 링크)
 - Screen Discription(Notion 링크)
 - Menu Structure(Notion
-***
- 링크)> 1. * 

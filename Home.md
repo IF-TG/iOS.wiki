@@ -1,1 +1,12 @@
-Welcome to the iOS wiki!
+### 목표 및 계획🎯
+
+### 프로젝트 협업 과정이 담긴!!!!
+ - Notion (노션 메인 사이트 링크)
+
+### it 상세 기획
+- Wire Frame(Notion 링크)
+- Information Architecture(Notion 링크)
+- Screen Discription(Notion 링크)
+- Menu Structure(Notion
+***
+ 링크)> 1. * 
